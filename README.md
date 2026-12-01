@@ -1,6 +1,6 @@
 # Ficha do Enxame — /swarm do Google Antigravity sem bagunça
 
-[![Ficha do Enxame](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-enxame-antigravity/guia/)
+[![Ficha do Enxame](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-enxame-antigravity/guia/index.html)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -83,4 +83,4 @@ Todas as saídas: [`exemplos/saidas.txt`](exemplos/saidas.txt).
 - Comandos (`/boost`, `/teamwork` e outros): https://antigravity.google/docs/slash-commands
 - `/teamwork`: https://antigravity.google/docs/teamwork
 
-Kit aberto e grátis do [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-enxame-antigravity). Licença MIT.
+Kit aberto e grátis do [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-enxame-antigravity/guia/index.html). Licença MIT.
