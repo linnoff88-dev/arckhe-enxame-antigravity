@@ -1,8 +1,8 @@
 ï»¿# Ficha do Enxame ê¢â¬â /swarm do Google Antigravity sem bagunêÂ§a
 
 <div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="48" />
-  <p><strong>Arckhé AI</strong></p>
+  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="48" />
+  <p><strong>ARCKHÉ AI</strong></p>
 </div>
 
 
@@ -94,6 +94,6 @@ Kit aberto e grêÂ¡tis do [ARCKHÉ AI](https://ARCKHÉ AI). LicenêÂ§a M
 ---
 
 <div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="32" />
-  <p><strong>Arckhé AI</strong></p>
+  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="32" />
+  <p><strong>ARCKHÉ AI</strong></p>
 </div>
