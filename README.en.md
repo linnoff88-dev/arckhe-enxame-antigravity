@@ -1,6 +1,6 @@
 # Swarm Sheet — Google Antigravity’s /swarm without the mess
 
-[![Swarm Sheet](guia/assets/banner-en.jpg)](https://linnoff88-dev.github.io/
+[![Swarm Sheet](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-enxame-antigravity/
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -12,7 +12,7 @@ Do you still ask a single agent to do everything? Google Antigravity’s `/swarm
 
 ## 📖 User guide
 
-Complete guide (landing page + walkthrough): **https://linnoff88-dev.github.io/
+Complete guide (landing page + walkthrough): **https://linnoff88-dev.github.io/arckhe-enxame-antigravity/
 
 🎬 Video: coming soon in the guide.
 

@@ -1,6 +1,6 @@
 # Ficha del Enjambre — /swarm de Google Antigravity sin desorden
 
-[![Ficha del Enjambre](guia/assets/banner-es.jpg)](https://linnoff88-dev.github.io/
+[![Ficha del Enjambre](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-enxame-antigravity/
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -12,7 +12,7 @@
 
 ## 📖 Guía de uso
 
-Guía completa (landing + paso a paso): **https://linnoff88-dev.github.io/
+Guía completa (landing + paso a paso): **https://linnoff88-dev.github.io/arckhe-enxame-antigravity/
 
 🎬 Vídeo: pronto en la guía.
 

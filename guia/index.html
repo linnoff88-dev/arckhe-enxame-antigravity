@@ -1,31 +1,32 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Ficha do Enxame — o /swarm do Google Antigravity sem bagunça</title>
 <meta name="description" content="Antes de digitar /swarm no Google Antigravity, escreva a Ficha do Enxame: quem é dono de quê, o que cada agente nêo toca, quando está pronto, quem verifica e quando parar. Kit grátis com conferidor de nota 0 a 8.">
-<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/
-<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/
-<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/
+<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-enxame-antigravity/
+<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-enxame-antigravity/
+<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-enxame-antigravity/
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
 <style>
   :root{
-    --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730;
-    --txt:#e9e9ee; --mut:#9a9aa6; --amb:#FACC15; --amb2:#f0c070; --sky:#38bdf8; --pro:#cbd5e1;
+    --bg:#0a0a14; --bg2:#14141f; --card:#1a1a2e; --line:#26263a;
+    --txt:#e8e6e0; --mut:#9a97a8; --amb:#6C67BD; --amb2:#aa85b1; --sky:#697B93; --pro:#cbd5e1;
     color-scheme:dark;
   }
   body.light{
-    --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea;
-    --txt:#1a1a22; --mut:#5b5b68; --amb:#a16207; --amb2:#a16207; --sky:#0369a1; --pro:#b45309;
+    --bg:#0a0a14; --bg2:#14141f; --card:#ffffff; --line:#e1e3ea;
+    --txt:#1a1a22; --mut:#5b5b68; --amb:#6C67BD; --amb2:#6C67BD; --sky:#697B93; --pro:#b45309;
     color-scheme:light;
   }
   body.light .hero .glow{opacity:.5}
   body.light pre{background:#0e0e14;color:#d6d6e0}
   body.light pre .c{color:#8a8a98}
-  body.light pre .k{color:#f0c070}
+  body.light pre .k{color:#aa85b1}
   *{box-sizing:border-box}
   html{scroll-behavior:smooth}
   body{margin:0;background:var(--bg);color:var(--txt);font:16px/1.65 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
@@ -53,8 +54,8 @@
   .lang a{color:var(--mut);padding:.2em .45em;border-radius:6px} .lang a.on{color:var(--amb);background:rgba(250,204,21,.12)}
   .tgl{background:var(--bg2);border:1px solid var(--line);color:var(--txt);width:38px;height:38px;border-radius:10px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;font-size:1.05rem}
   .tgl:hover{border-color:var(--amb)}
-  .btn{display:inline-block;background:var(--amb);color:#1a1206;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
-  body.light .btn{background:#FACC15;color:#1a1206}
+  .btn{display:inline-block;background:var(--amb);color:#0a0a14;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
+  body.light .btn{background:#6C67BD;color:#0a0a14}
   .btn.ghost{background:transparent;color:var(--txt);border:1px solid var(--line)}
   @media(max-width:1100px){nav .links a.sec{display:none}}
   @media(max-width:520px){nav .wrap{gap:8px;padding:8px 14px;height:auto;flex-wrap:wrap} nav .links{gap:8px;margin-left:0;width:100%;justify-content:space-between} nav .btn{padding:.45em .7em;font-size:.82rem} .tgl{width:34px;height:34px}}
@@ -90,7 +91,7 @@
   .step{display:grid;grid-template-columns:46px minmax(0,1fr);gap:16px;margin-bottom:28px}
   .step>div,.card{min-width:0}
   p code,li code,td code{overflow-wrap:anywhere;font-size:.88em;background:var(--bg2);border:1px solid var(--line);border-radius:6px;padding:.05em .35em}
-  .step .b{width:46px;height:46px;border-radius:12px;background:#FACC15;color:#1a1206;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
+  .step .b{width:46px;height:46px;border-radius:12px;background:#6C67BD;color:#0a0a14;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
   .step h3{font-size:1.12rem;margin-bottom:.3em}
   .step p{color:var(--mut);margin:.2em 0 .7em}
   .ex{display:grid;grid-template-columns:1fr 1fr;gap:18px}
@@ -105,7 +106,7 @@
   .phase .d strong{display:block;margin-bottom:.2em}
   .phase .d span{color:var(--mut);font-size:.92rem}
   .note{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--amb);border-radius:12px;padding:14px 18px;margin:0 0 24px;color:var(--txt);font-size:.95rem}
-  body.light .note{border-left-color:#EAB308;background:#FEF9C3}
+  body.light .note{border-left-color:#6C67BD;background:#6C67BD}
   .note.warn{border-left-color:#f28b82}
   .tbl{width:100%;border-collapse:collapse;font-size:.92rem}
   .tblwrap{overflow-x:auto;border:1px solid var(--line);border-radius:14px}
@@ -166,7 +167,7 @@
     <a class="sec" href="#tecnico">Kit (técnico)</a>
     <span class="lang"><a class="on" href="./">PT</a><a href="en/">EN</a><a href="es/">ES</a></span>
     <button class="tgl" id="themeToggle" aria-label="Alternar tema" title="Alternar tema">🌙</button>
-    <a class="btn" href="https://github.com/linnoff88-dev/enxame-antigravity" target="_blank" rel="noopener">GitHub</a>
+    <a class="btn" href="https://github.com/linnoff88-dev/arckhe-enxame-antigravity" target="_blank" rel="noopener">GitHub</a>
   </div>
 </div></nav>
 
@@ -179,17 +180,17 @@
       <p class="lead">Um agente sozinho faz uma coisa de cada vez e se perde em tarefa grande. Vários agentes sem combinado mexem no mesmo arquivo, ninguém confere e a sua cota vai embora. A ficha resolve isso antes de você digitar /swarm.</p>
       <div class="cta">
         <a class="btn" href="#entender">Entender em 5 minutos</a>
-        <a class="btn ghost" href="https://github.com/linnoff88-dev/enxame-antigravity" target="_blank" rel="noopener">Ver no GitHub</a>
+        <a class="btn ghost" href="https://github.com/linnoff88-dev/arckhe-enxame-antigravity" target="_blank" rel="noopener">Ver no GitHub</a>
       </div>
     </div>
-    <figure><img src="assets/banner.jpg" alt="Banner Ficha do Enxame: divida o /swarm do Antigravity sem bagunça, com robôs em mesas separadas ligados a um quadro de mensagens"></figure>
+    <figure><img src="../capa/capa.png" alt="Banner Ficha do Enxame: divida o /swarm do Antigravity sem bagunça, com robôs em mesas separadas ligados a um quadro de mensagens"></figure>
   </div>
 </header>
 
 <section id="resumo" class="resumo"><div class="wrap">
   <span class="chip">Em resumo</span>
   <p>O Google lançou no Antigravity o comando <strong>/swarm</strong>: você descreve uma tarefa e um coordenador a divide entre vários agentes com nome, que trabalham ao mesmo tempo, enquanto um verificador revisa e testa. Isso só dá certo se as partes nêo se atropelarem. A <strong>Ficha do Enxame</strong> é uma folha curta que você escreve antes: quem é dono de quê, o que cada um nêo toca, quando está pronto, quem verifica e quando parar. Este guia explica o /swarm pela documentaçêo oficial e traz um kit grátis que confere a sua ficha e monta o texto para colar. Precisa do plano Google AI Pro ou Ultra para o /swarm e de Python 3 para o kit.</p>
-  <figure class="bigfig"><img src="assets/banner-grade.jpg" alt="Os 6 pontos da ficha: uma tarefa clara, cada peça com dono, ninguém mexe no do outro, um verificador revisa, limite de cota, prompt pronto para colar" loading="lazy"></figure>
+  <figure class="bigfig"><img src="assets/../capa/capa.png" alt="Os 6 pontos da ficha: uma tarefa clara, cada peça com dono, ninguém mexe no do outro, um verificador revisa, limite de cota, prompt pronto para colar" loading="lazy"></figure>
 </div></section>
 
 <section id="video"><div class="wrap">
@@ -334,7 +335,7 @@
   <p class="sub">Para o kit, só Python 3. Para usar o /swarm, o Antigravity (app ou CLI) num plano Google AI Pro ou Ultra.</p>
   <div class="grid g2">
     <div class="card"><h3>Python 3</h3><p>Qualquer versêo recente. Confira:</p><pre><span class="k">python3</span> --version</pre></div>
-    <div class="card"><h3>O kit</h3><p>Baixe o repositório:</p><pre><span class="k">git clone</span> <span class="s">https://github.com/linnoff88-dev/enxame-antigravity</span>
+    <div class="card"><h3>O kit</h3><p>Baixe o repositório:</p><pre><span class="k">git clone</span> <span class="s">https://github.com/linnoff88-dev/arckhe-enxame-antigravity</span>
 <span class="k">cd</span> enxame-antigravity</pre></div>
   </div>
 </div></section>
@@ -439,7 +440,7 @@ OK</span></pre>
   <div class="wrap">
     <div class="pill">Python 3</div><div class="pill">Markdown</div><div class="pill">Google Antigravity /swarm</div>
     <p style="margin-top:18px">Ficha do Enxame · kit aberto, licença MIT · nêo afiliado ao Google ·
-      <a href="https://github.com/linnoff88-dev/enxame-antigravity">linnoff88-dev/enxame-antigravity</a> ·
+      <a href="https://github.com/linnoff88-dev/arckhe-enxame-antigravity">linnoff88-dev/enxame-antigravity</a> ·
       <a href="https://antigravity.google/docs/swarm">documentaçêo oficial</a> ·
       <a href="https://ARCKHÉ AI">ARCKHÉ AI</a></p>
   </div>
