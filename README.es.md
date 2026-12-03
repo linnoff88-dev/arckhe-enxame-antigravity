@@ -83,4 +83,4 @@ Todas las salidas: [`exemplos/saidas.txt`](exemplos/saidas.txt) (en portugués).
 - Comandos (`/boost`, `/teamwork` y otros): https://antigravity.google/docs/slash-commands
 - `/teamwork`: https://antigravity.google/docs/teamwork
 
-Kit abierto y gratuito de [ARCKHÉ AI](https://ARCKHÉ AI). Licencia MIT.
+Kit abierto y gratuito de [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-ai/). Licencia MIT.
