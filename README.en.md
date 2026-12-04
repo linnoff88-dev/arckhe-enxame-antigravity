@@ -1,6 +1,6 @@
 # Swarm Sheet — Google Antigravity’s /swarm without the mess
 
-[![Swarm Sheet](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-enxame-antigravity/
+[![Swarm Sheet](https://linnoff88-dev.github.io/arckhe-enxame-antigravity/guia/)](https://linnoff88-dev.github.io/arckhe-enxame-antigravity/
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
